@@ -1,0 +1,12 @@
+langchain==0.3.26        # Stable version of LangChain
+flask==3.1.1             # For creating the web application
+sentence-transformers==4.1.0  # For sentence embeddings
+pypdf==5.6.1             # For PDF processing
+python-dotenv==1.1.0     # For environment variable management
+langchain-pinecone==0.2.8    # For Pinecone vector store integration
+langchain-openai==0.3.24     # For OpenAI integration
+langchain-community==0.3.26  # For community-contributed modules
+
+-e .
+
+
